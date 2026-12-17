@@ -2,3 +2,9 @@
 **/node_modules
 
 **/temp.txt
+
+**/.env
+
+**/package-lock.json
+
+**/dados
