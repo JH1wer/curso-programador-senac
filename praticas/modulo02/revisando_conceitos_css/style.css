@@ -1,0 +1,83 @@
+* { 
+  box-sizing: border-box; /* Inclui borda e padding na largura */ 
+} 
+body { 
+  margin: 0; /* Remove a margem padrão */ 
+  background-color: #f4f6f8; /* Fundo hexadecimal */ 
+  color: rgb(0, 59, 112); /* Cor RGB */ 
+  font-family: Arial, sans-serif; /* Família de fontes */ 
+  font-size: 16px; /* Tamanho do texto */ 
+  line-height: 1.5; /* Altura da linha */ 
+  min-height: 100vh; /* Altura mínima da janela */ 
+} 
+.painel { 
+  width: 90%; /* Largura relativa ao contêiner */ 
+  max-width: 800px; /* Limite de largura */ 
+  margin: 30px auto; /* Centraliza horizontalmente */ 
+  padding: 1rem; /* Espaço interno */ 
+  background-color: white; /* Fundo branco */ 
+  border: 1px solid #ccc; /* Contorno */ 
+  border-radius: 8px; /* Cantos arredondados */ 
+  position: relative; /* Referência de posicionamento */ 
+} 
+#titulo { 
+  font-size: 2rem; /* Tamanho relativo à fonte raiz */ 
+  font-weight: 700; /* Negrito */ 
+  text-align: center; /* Centraliza o texto */ 
+  text-transform: uppercase; /* Letras maiúsculas */ 
+} 
+.aviso { 
+  text-align: center; /* Centraliza o aviso */ 
+  text-decoration: underline; /* Sublinha o texto */ 
+} 
+.lista { 
+  display: flex; /* Ativa Flexbox */ 
+  flex-direction: row; /* Organiza em linha */ 
+  justify-content: center; /* Alinha no eixo principal */ 
+  align-items: center; /* Alinha no eixo transversal */ 
+  gap: 16px; /* Espaço entre cartões */ 
+  flex-wrap: wrap; /* Permite quebra de linha */ 
+} 
+
+.cartao { 
+  background-color: rgba(0, 59, 112, 0.1); /* Fundo translúcido */ 
+  width: 180px; /* Largura do cartão */ 
+  min-height: 60px; /* Altura mínima */ 
+  padding: 16px; /* Espaço interno */ 
+  margin: 4px; /* Espaço externo */ 
+  border: 1px solid #003b70; /* Borda azul */ 
+  border-radius: 8px; /* Cantos arredondados */ 
+  text-align: center; /* Centraliza o texto */ 
+} 
+form { 
+  display: flex; /* Ativa Flexbox */ 
+  flex-direction: column; /* Organiza em coluna */ 
+  gap: 8px; /* Separa os campos */ 
+  margin: 20px 0; /* Margens verticais */ 
+} 
+input { 
+  width: 100%; /* Ocupa a largura disponível */ 
+  padding: 0.6em; /* Espaço relativo à fonte */ 
+  border: 1px solid #aaa; /* Borda dos campos */ 
+  border-radius: 4px; /* Arredonda os cantos */ 
+} 
+button { 
+  background: navy; /* Fundo azul-marinho */ 
+  color: white; /* Texto branco */ 
+  padding: 10px; /* Espaço interno */ 
+  border: 0; /* Remove a borda */ 
+  border-radius: 6px; /* Arredonda os cantos */ 
+  cursor: pointer; /* Indica ação de clique */ 
+} 
+table { 
+  width: 100%; /* Largura da tabela */ 
+  border-collapse: collapse; /* Une bordas adjacentes */ 
+} 
+th, td { 
+  padding: 8px; /* Espaço dentro das células */ 
+  border: 1px solid #ddd; /* Contorno das células */ 
+  text-align: left; /* Alinha o texto à esquerda */ 
+} 
+th { 
+  background-color: #dbeafe; /* Fundo do cabeçalho */ 
+} 

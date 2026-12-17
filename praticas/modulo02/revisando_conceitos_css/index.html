@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <style>
+        .aviso {
+            font-style: italic;
+        }
+    </style>
+    <title>Biblioteca Digital</title>
+</head>
+<body>
+    <main class="painel">
+        <h1 id="titulo">Biblioteca digital</h1>
+        <p class="aviso">Cadastre e consulte livros.</p>
+        <section class="lista">
+            <div class="cartao">Cadastro</div>
+            <div class="cartao">Catalago</div>
+            <div class="cartao">Consulta</div>
+        </section>
+        <form id="formula">
+            <label for="livro">Titulo do livro</label>
+            <input id="livro" required>
+            <label for="autor">Autor</label>
+            <input id="autor" required>
+            <button type="submit">Cadastrar</button>
+        </form>
+        <p id="mensagem" style="color: green;" role="status"></p>
+        <table id="my-table">
+            <thead>
+                <tr>
+                    <th>Autor</th>
+                    <th>livro</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+        <template id="cattemplate">
+            <tr>
+                <td class="autor"></td>
+                <td class="livro"></td>
+            </tr>
+        </template>
+    </main>
+    <script type="module" src="App.js"></script>
+</body>
+</html>
